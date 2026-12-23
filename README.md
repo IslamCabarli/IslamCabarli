@@ -31,7 +31,7 @@ I'm a **Junior Full-Stack Developer** who enjoys building modern web application
 | **Frontend** | Angular · React · Tailwind CSS |
 | **Backend** | Node.js · Laravel · JWT · REST API |
 | **Databases** | PostgreSQL · MySQL · MongoDB |
-| **Tools** | Git · Postman · Swagger · VS Code |
+| **Tools** |Wordpress · Git · Postman · Swagger · VS Code |
 
 ---
 
